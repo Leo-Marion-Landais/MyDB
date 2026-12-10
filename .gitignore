@@ -1,0 +1,20 @@
+# Compiled executables
+*.exe
+
+# Object files
+*.o
+*.obj
+
+# Debug files
+*.pdb
+
+# Build directories
+build/
+bin/
+
+# VS Code configuration
+.vscode/
+
+# Temporary files
+*.tmp
+*.log
